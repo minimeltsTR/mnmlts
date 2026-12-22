@@ -40,7 +40,7 @@ export function Hero() {
 
       {/* Hero arkaplan videosu (gradientin önünde, içeriğin altında, %40 opaklık) */}
       <video
-        src="/videos/hero-bg-mnmlts.webm"
+        src={imagePath("/videos/hero-bg-mnmlts.webm")}
         poster={imagePath("/images/hero-poster.jpg")}
         className="absolute inset-0 w-full h-full object-cover z-0 opacity-40"
         autoPlay
