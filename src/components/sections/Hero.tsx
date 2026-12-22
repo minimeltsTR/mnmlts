@@ -29,68 +29,26 @@ export function Hero() {
   }, []);
 
   return (
-    <section className="relative min-h-dvh flex flex-col overflow-hidden overflow-x-safe bg-gradient-hero text-white">
+    <section className="relative min-h-dvh flex flex-col overflow-hidden overflow-x-safe text-white">
       <div className="absolute inset-0 -z-10 overflow-hidden">
         <div className="absolute top-[-10%] left-[-5%] w-[600px] h-[600px] bg-brand-mini-400 blob-shape opacity-20 blur-[100px]" />
         <div className="absolute bottom-[-10%] right-[-5%] w-[700px] h-[700px] bg-brand-melts-500 blob-shape-2 opacity-20 blur-[120px]" />
       </div>
 
-      {/* Dekoratif boncuklar (parlak, buzlu dondurma topu görünümü) */}
-      <div className="pointer-events-none absolute inset-0 z-0">
-        {/* Soğuk buhar arkası (cryo mist) */}
-        <div
-          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-radial from-[#D2E9F4]/25 to-transparent opacity-25 rounded-full pointer-events-none"
-          aria-hidden="true"
-        />
-        <div data-gsap="bead-wrapper" className="absolute top-24 right-10 w-10 h-10">
-          <div data-gsap="bead" className="ice-bead bead-berry border border-white/45 w-full h-full" aria-hidden="true" />
-        </div>
-        <div data-gsap="bead-wrapper" className="absolute bottom-32 left-12 w-7 h-7">
-          <div data-gsap="bead" className="ice-bead bead-mint border border-white/45 w-full h-full" aria-hidden="true" />
-        </div>
-        <div data-gsap="bead-wrapper" className="absolute top-[40%] left-8 w-8 h-8">
-          <div data-gsap="bead" className="ice-bead bead-mango border border-white/45 w-full h-full" aria-hidden="true" />
-        </div>
-        <div data-gsap="bead-wrapper" className="absolute top-[70%] right-6 w-6 h-6">
-          <div data-gsap="bead" className="ice-bead bead-berry border border-white/45 w-full h-full" aria-hidden="true" />
-        </div>
-        <div data-gsap="bead-wrapper" className="absolute bottom-20 left-[20%] w-9 h-9">
-          <div data-gsap="bead" className="ice-bead bead-mint border border-white/45 w-full h-full" aria-hidden="true" />
-        </div>
-        <div data-gsap="bead-wrapper" className="absolute top-60 left-[60%] w-5 h-5">
-          <div data-gsap="bead" className="ice-bead bead-mango border border-white/45 w-full h-full" aria-hidden="true" />
-        </div>
-        <div data-gsap="bead-wrapper" className="absolute top-16 left-20 w-6 h-6">
-          <div data-gsap="bead" className="ice-bead bead-sky border border-white/45 w-full h-full" aria-hidden="true" />
-        </div>
-        <div data-gsap="bead-wrapper" className="absolute bottom-16 right-24 w-8 h-8">
-          <div data-gsap="bead" className="ice-bead bead-choco border border-white/45 w-full h-full" aria-hidden="true" />
-        </div>
-        <div data-gsap="bead-wrapper" className="absolute top-[85%] left-[40%] w-4 h-4">
-          <div data-gsap="bead" className="ice-bead bead-mint border border-white/45 w-full h-full" aria-hidden="true" />
-        </div>
-        <div data-gsap="bead-wrapper" className="absolute top-40 right-[40%] w-5 h-5">
-          <div data-gsap="bead" className="ice-bead bead-mango border border-white/45 w-full h-full" aria-hidden="true" />
-        </div>
-        <div data-gsap="bead-wrapper" className="absolute bottom-40 left-[80%] w-6 h-6">
-          <div data-gsap="bead" className="ice-bead bead-berry border border-white/45 w-full h-full" aria-hidden="true" />
-        </div>
-        <div data-gsap="bead-wrapper" className="absolute top-70 left-10 w-4 h-4">
-          <div data-gsap="bead" className="ice-bead bead-sky border border-white/45 w-full h-full" aria-hidden="true" />
-        </div>
-        <div data-gsap="bead-wrapper" className="absolute bottom-10 left-40 w-5 h-5">
-          <div data-gsap="bead" className="ice-bead bead-sky border border-white/45 w-full h-full" aria-hidden="true" />
-        </div>
-        <div data-gsap="bead-wrapper" className="absolute top-[90%] left-[10%] w-6 h-6">
-          <div data-gsap="bead" className="ice-bead bead-choco border border-white/45 w-full h-full" aria-hidden="true" />
-        </div>
-        <div data-gsap="bead-wrapper" className="absolute top-30 right-[20%] w-4 h-4">
-          <div data-gsap="bead" className="ice-bead bead-mint border border-white/45 w-full h-full" aria-hidden="true" />
-        </div>
-        <div data-gsap="bead-wrapper" className="absolute bottom-60 right-10 w-7 h-7">
-          <div data-gsap="bead" className="ice-bead bead-mango border border-white/45 w-full h-full" aria-hidden="true" />
-        </div>
-      </div>
+      {/* Hero arkaplan gradienti (videonun arkasında, z-0) */}
+      <div className="absolute inset-0 z-[0] bg-gradient-hero" />
+
+      {/* Hero arkaplan videosu (gradientin önünde, içeriğin altında, %40 opaklık) */}
+      <video
+        src="/videos/hero-bg-mnmlts.webm"
+        poster={imagePath("/images/hero-poster.jpg")}
+        className="absolute inset-0 w-full h-full object-cover z-0 opacity-40"
+        autoPlay
+        muted
+        loop
+        playsInline
+        aria-label="minimelts hero arkaplan videosu"
+      />
 
       <div ref={containerRef} className="relative z-10 w-full flex-1 flex flex-col section-padding pt-[clamp(5rem,12vh,9rem)]">
         <div className="flex items-center justify-between">
@@ -138,7 +96,8 @@ export function Hero() {
         </div>
       </div>
 
-      <svg className="w-full h-48 text-white block" viewBox="0 0 1440 320" preserveAspectRatio="none">
+      {/* Dalga efekti videonun önünde, içerik ile aynı seviyede */}
+      <svg className="w-full h-48 text-white block z-10" viewBox="0 0 1440 320" preserveAspectRatio="none">
         <path className="fill-current" d="M0,128L48,138.7C96,149,192,171,288,160C384,149,480,117,576,117C672,117,768,149,864,160C960,171,1056,149,1152,138.7C1248,128,1344,128,1392,133.3L1440,128L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z" />
       </svg>
     </section>
