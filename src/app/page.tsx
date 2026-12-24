@@ -6,6 +6,7 @@ import { Footer } from "@/components/layout/Footer";
 import { FloatingBlobs } from "@/components/animations/FloatingBlobs";
 import { useMiniMeltsAnimations } from "@/components/animations/useMiniMeltsAnimations";
 import { Hero } from "@/components/sections/Hero";
+import { AuthorityStrip } from "@/components/sections/AuthorityStrip";
 import { TechSection } from "@/components/sections/TechSection";
 import { ServisGrid } from "@/components/sections/ServisGrid";
 import { FlavorGrid } from "@/components/sections/FlavorGrid";
@@ -21,6 +22,7 @@ export default function Home() {
       <main ref={containerRef} id="main-content">
         <Hero />
         <TechSection />
+        <AuthorityStrip />
         <ServisGrid />
         <FlavorGrid />
       </main>

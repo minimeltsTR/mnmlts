@@ -1,52 +1,54 @@
-﻿"use client";
+"use client";
 
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { Snowflake, Zap, Leaf, Droplets } from "lucide-react";
+import Image from "next/image";
+import { imagePath } from "@/lib/basePath";
 
 gsap.registerPlugin(ScrollTrigger);
 
 const techFeatures = [
   {
-    icon: Snowflake,
-    title: "-197C Sıvı Nitrojen",
+    title: "-197°C Sıvı Nitrojen",
     description:
       "Kriyojenik dondurma teknolojisi ile çok düşük sıcaklıklarda hızla dondurulur.",
+    image: imagePath("/images/tekno/197c.webp"),
+    alt: "-197°C Sıvı Nitrojen",
   },
   {
-    icon: Zap,
-    title: "Patentli Teknoloji",
+    title: "İmza Form",
     description:
-      "rünün arkasındaki yenilikçi teknoloji, yüksek kalitenin garantisidir.",
+      "Minicik kürelerden oluşan dondurma. Rengiyle göz alır, aromasıyla mest eder.",
+    image: imagePath("/images/tekno/imza.webp"),
+    alt: "İmza Form",
   },
   {
-    icon: Leaf,
-    title: "Doğal çerik",
+    title: "Doğal İçerik",
     description:
       "Yapay koruyucu madde yok, genetiği değiştirilmiş içerik maddesi yok.",
+    image: imagePath("/images/tekno/Dogal_icerik.webp"),
+    alt: "Doğal İçerik",
   },
   {
-    icon: Droplets,
     title: "Doğal Renkler",
     description:
       "Muhteşem renkler yalnızca doğal gıda boyalarının kullanımından gelir.",
+    image: imagePath("/images/tekno/dogal_renk.webp"),
+    alt: "Doğal Renkler",
   },
 ];
 
 export function TechSection() {
   const sectionRef = useRef<HTMLDivElement>(null);
+  const gridRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const ctx = gsap.context(() => {
-      if (!sectionRef.current) return;
-
+      if (!gridRef.current) return;
       gsap.fromTo(
-        sectionRef.current.querySelectorAll(".tech-card"),
-        {
-          y: 30,
-          opacity: 0,
-        },
+        gridRef.current.querySelectorAll("article"),
+        { y: 30, opacity: 0 },
         {
           y: 0,
           opacity: 1,
@@ -54,14 +56,14 @@ export function TechSection() {
           stagger: 0.12,
           ease: "power2.out",
           scrollTrigger: {
-            trigger: sectionRef.current,
+            trigger: gridRef.current,
             start: "top 80%",
             toggleActions: "play none none none",
             once: true,
           },
         }
       );
-    }, sectionRef);
+    }, gridRef);
 
     return () => ctx.revert();
   }, []);
@@ -69,41 +71,51 @@ export function TechSection() {
   return (
     <section
       ref={sectionRef}
-      className="min-h-dvh section-padding relative overflow-hidden overflow-x-safe bg-gradient-to-b from-white via-brand-melts-50 to-brand-melts-100"
+      className="min-h-dvh section-padding relative overflow-hidden overflow-x-safe bg-gradient-to-b from-white to-[#0A7D8A]"
     >
       <div className="absolute inset-0 -z-10 overflow-hidden">
         <div className="absolute top-[-10%] left-[-5%] w-[600px] h-[600px] bg-brand-mini-200/40 rounded-full blur-[120px]" />
-        <div className="absolute bottom-[-10%] right-[-5%] w-[700px] h-[700px] bg-brand-melts-200/30 rounded-full blur-[140px]" />
       </div>
 
       <div className="section-container">
         <div className="text-center mb-16">
-          <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mb-4">
+          <h2 className="font-display text-3xl md:text-4xl font-bold text-[#0A7D8A] mb-4">
             Bilimle Buluşan Lezzet
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-lg text-[#0A7D8A] max-w-2xl mx-auto">
             Kriyojenik dokunuş sayesinde her boncukta yoğun aroma ve ferahlatıcı
             doku.
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-          {techFeatures.map((feature, idx) => (
-            <div
-              key={feature.title}
-              className="tech-card rounded-3xl p-8 bg-white/80 backdrop-blur-sm border border-white/50 shadow-sm text-center transition-all hover:shadow-lg"
-            >
-              <div className="w-14 h-14 rounded-2xl bg-gradient-primary flex items-center justify-center mx-auto mb-6 shadow-lg shadow-brand-mini-600/30">
-                <feature.icon size={32} className="text-white" />
-              </div>
-              <h3 className="font-display font-bold text-lg text-foreground mb-3">
-                {feature.title}
-              </h3>
-              <p className="text-sm text-muted-foreground leading-relaxed">
-                {feature.description}
-              </p>
-            </div>
-          ))}
+        <div ref={gridRef} className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          {techFeatures.map((feature, idx) => {
+            return (
+              <article
+                key={idx}
+                className="group relative overflow-hidden rounded-xl bg-white/10 shadow-xs ring-1 ring-[#0A7D8A]/20 transition-shadow hover:shadow-lg"
+              >
+                <div className="relative bg-white/10 aspect-[100/81] overflow-hidden">
+                  <Image
+                    src={feature.image}
+                    alt={feature.alt}
+                    fill
+                    className="object-cover object-center"
+                    sizes="(max-width: 768px) 100vw, 25vw"
+                    loading="lazy"
+                  />
+                </div>
+                <div className="p-4">
+                  <h3 className="text-lg font-medium text-white">
+                    {feature.title}
+                  </h3>
+                  <p className="mt-2 text-[15px] text-white">
+                    {feature.description}
+                  </p>
+                </div>
+              </article>
+            );
+          })}
         </div>
       </div>
     </section>

@@ -53,10 +53,10 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "32x32", type: "image/x-icon" },
-      { url: "/favicon-150x150.png", sizes: "150x150", type: "image/png" },
+      { url: "/favicon-150x150.webp", sizes: "150x150", type: "image/png" },
     ],
     apple: [
-      { url: "/apple-touch-icon.png", sizes: "300x300", type: "image/png" },
+      { url: "/apple-touch-icon.webp", sizes: "300x300", type: "image/png" },
     ],
   },
   alternates: {
@@ -88,3 +88,4 @@ export default function RootLayout({
     </html>
   );
 }
+

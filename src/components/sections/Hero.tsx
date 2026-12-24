@@ -41,7 +41,7 @@ export function Hero() {
       {/* Hero arkaplan videosu (gradientin önünde, içeriğin altında, %40 opaklık) */}
       <video
         src={imagePath("/videos/hero-bg-mnmlts.webm")}
-        poster={imagePath("/images/hero-poster.jpg")}
+        poster={imagePath("/images/hero-poster.webp")}
         className="absolute inset-0 w-full h-full object-cover z-0 opacity-40"
         autoPlay
         muted
@@ -81,7 +81,7 @@ export function Hero() {
 
           <div className="lg:w-3/5 relative">
             <div ref={videoRef} className="relative rounded-[4rem] overflow-hidden shadow-2xl border-4 border-white/20 h-[465px]">
-              <video src="./videos/hero-bg.webm" poster={imagePath("/images/hero-poster.jpg")} className="w-full h-full object-cover block" autoPlay muted loop playsInline aria-label="minimelts dondurma tanıtım videosu" />
+              <video src="./videos/hero-bg.webm" poster={imagePath("/images/hero-poster.webp")} className="w-full h-full object-cover block" autoPlay muted loop playsInline aria-label="minimelts dondurma tanıtım videosu" />
               <div className="absolute inset-x-1/2 bottom-6 -translate-x-1/2 flex flex-col items-center gap-1 px-5 py-3 max-w-2xl w-full rounded-full bg-white shadow-[0_4px_20px_rgba(0,0,0,0.15)] border border-white/80 z-20">
                 <div className="flex items-center gap-1 text-[11px] font-black text-brand-mini-600 uppercase tracking-wider whitespace-nowrap leading-none">
                   <span>-197 °C Sıvı Nitrojen</span>
@@ -103,3 +103,4 @@ export function Hero() {
     </section>
   );
 }
+

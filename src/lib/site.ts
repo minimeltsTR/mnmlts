@@ -8,8 +8,9 @@ export const SITE = {
   name: SITE_NAME,
   url: SITE_URL,
   description: SITE_DESCRIPTION,
-  ogImage: imagePath("/images/hero.png"),
-  logo: imagePath("/images/logo.png"),
+  ogImage: imagePath("/images/hero.webp"),
+  logo: imagePath("/images/logo.webp"),
   contact: CONTACT,
   social: SOCIAL,
 } as const;
+

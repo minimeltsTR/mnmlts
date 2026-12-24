@@ -42,17 +42,17 @@ export function StorySection() {
   }, []);
 
   return (
-    <section className="min-h-dvh section-padding overflow-x-safe">
+    <section className="min-h-dvh section-padding overflow-x-safe bg-slate-950">
       <div ref={sectionRef} className="section-container" style={{ maxWidth: "56rem" }}>
         {STORY_SECTIONS.map((section, idx) => (
           <div key={section.title} className="mb-16 last:mb-0">
-            <h3 className="font-display text-2xl md:text-3xl font-bold text-foreground mb-6 border-l-4 border-gradient-primary pl-4">
+            <h3 className="font-display text-2xl md:text-3xl font-bold text-white mb-6 border-l-4 border-gradient-primary pl-4">
               {section.title}
             </h3>
             {section.title === "Bilimle Buluşan Lezzet: Kriyojenik Dokunuş" && (
               <div className="mt-6 mb-8 flex justify-center">
                 <Image
-                  src={imagePath("/images/inv-tec.png")}
+                  src={imagePath("/images/inv-tec.webp")}
                   alt="Kriyojenik teknoloji"
                   width={560}
                   height={320}
@@ -64,7 +64,7 @@ export function StorySection() {
             {section.title === "Global Miras, Yerel Heyecan" && (
               <div className="mt-6 mb-8 flex justify-center">
                 <Image
-                  src={imagePath("/images/mmworld-1024x586.png")}
+                  src={imagePath("/images/mmworld-1024x586.webp")}
                   alt="Dünya çapında minimelts"
                   width={560}
                   height={320}
@@ -73,7 +73,7 @@ export function StorySection() {
                 />
               </div>
             )}
-            <p className="text-lg text-muted-foreground leading-relaxed mb-4">
+            <p className="text-lg text-white leading-relaxed mb-4">
               {section.content}
             </p>
             {section.benefits && (

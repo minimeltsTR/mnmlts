@@ -98,7 +98,7 @@ export function FlavorGrid() {
           ))}
         </div>
 
-        <div ref={gridRef} className="grid md:grid-cols-3 lg:grid-cols-4 gap-8">
+        <div ref={gridRef} className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
           {filteredFlavors.map((flavor) => (
             <article
               key={flavor.id}

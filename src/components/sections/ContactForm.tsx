@@ -102,7 +102,7 @@ export function ContactForm() {
         <div className="bg-white rounded-3xl p-8 md:p-12 shadow-xl border border-border/50">
           <div className="mb-6 text-center">
             <Image
-              src={imagePath("/images/logo.png")}
+              src={imagePath("/images/logo.webp")}
               alt="minimelts logo"
               width={120}
               height={40}

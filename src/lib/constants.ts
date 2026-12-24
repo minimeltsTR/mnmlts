@@ -34,7 +34,7 @@ export const FLAVORS = [
   {
     id: "cikolata",
     name: "Çikolata",
-    image: imagePath("/images/flavors/cikolata.jpg"),
+    image: imagePath("/images/flavors/cikolata.webp"),
     color: "bg-brown-600",
     badges: ["Favori"],
     badgeVariant: ["bg-amber-500"],
@@ -45,7 +45,7 @@ export const FLAVORS = [
   {
     id: "vanilya",
     name: "Vanilya",
-    image: imagePath("/images/flavors/vanilya.jpg"),
+    image: imagePath("/images/flavors/vanilya.webp"),
     color: "bg-yellow-100",
     badges: [],
     badgeVariant: [],
@@ -56,7 +56,7 @@ export const FLAVORS = [
   {
     id: "cilek",
     name: "Çilek",
-    image: imagePath("/images/flavors/cilek.jpg"),
+    image: imagePath("/images/flavors/cilek.webp"),
     color: "bg-red-500",
     badges: [],
     badgeVariant: [],
@@ -67,7 +67,7 @@ export const FLAVORS = [
   {
     id: "mango",
     name: "Mango",
-    image: imagePath("/images/flavors/mango.jpg"),
+    image: imagePath("/images/flavors/mango.webp"),
     color: "bg-orange-400",
     badges: ["Vegan / Süt Yok", "Ferahlatıcı"],
     badgeVariant: ["bg-emerald-500", "bg-cyan-400"],
@@ -78,7 +78,7 @@ export const FLAVORS = [
   {
     id: "muzlu-split",
     name: "Muzlu Split",
-    image: imagePath("/images/flavors/muz-karisim.jpg"),
+    image: imagePath("/images/flavors/muz-karisim.webp"),
     color: "bg-yellow-300",
     badges: [],
     badgeVariant: [],
@@ -89,7 +89,7 @@ export const FLAVORS = [
   {
     id: "bubble-sakiz",
     name: "Bubble Sakız",
-    image: imagePath("/images/flavors/bubble-sakizli.jpg"),
+    image: imagePath("/images/flavors/bubble-sakizli.webp"),
     color: "bg-pink-400",
     badges: ["Çocukların Gözdesi"],
     badgeVariant: ["bg-pink-500"],
@@ -100,7 +100,7 @@ export const FLAVORS = [
   {
     id: "yaban-mersini",
     name: "Yaban Mersini",
-    image: imagePath("/images/flavors/yabanmersini.jpg"),
+    image: imagePath("/images/flavors/yabanmersini.webp"),
     color: "bg-brand-melts-600",
     badges: [],
     badgeVariant: [],
@@ -111,7 +111,7 @@ export const FLAVORS = [
   {
     id: "pamuk-sekeri",
     name: "Pamuk Şekeri",
-    image: imagePath("/images/flavors/pamukseker.jpg"),
+    image: imagePath("/images/flavors/pamukseker.webp"),
     color: "bg-pink-200",
     badges: ["Çocukların Gözdesi"],
     badgeVariant: ["bg-pink-500"],
@@ -122,7 +122,7 @@ export const FLAVORS = [
   {
     id: "limon-lime",
     name: "Limonlu Lime",
-    image: imagePath("/images/flavors/limon-lime.jpg"),
+    image: imagePath("/images/flavors/limon-lime.webp"),
     color: "bg-lime-400",
     badges: ["Vegan / Süt Yok", "Ferahlatıcı"],
     badgeVariant: ["bg-emerald-500", "bg-cyan-400"],
@@ -133,7 +133,7 @@ export const FLAVORS = [
   {
     id: "kurabiye-kremali",
     name: "Kurabiye Kremalı",
-    image: imagePath("/images/flavors/kurabiye-krema.jpg"),
+    image: imagePath("/images/flavors/kurabiye-krema.webp"),
     color: "bg-orange-200",
     badges: [],
     badgeVariant: [],
@@ -144,7 +144,7 @@ export const FLAVORS = [
   {
     id: "nane-cikolata",
     name: "Nane & Çikolata",
-    image: imagePath("/images/flavors/cikolata-nane.jpg"),
+    image: imagePath("/images/flavors/cikolata-nane.webp"),
     color: "bg-emerald-400",
     badges: ["Ferahlatıcı"],
     badgeVariant: ["bg-cyan-400"],
@@ -159,21 +159,21 @@ export const SERVINGS = [
     id: "bardak",
     name: "Bardak",
     weight: "60 g",
-    image: imagePath("/images/servings/minimelts_buyuk.png"),
+    image: imagePath("/images/servings/minimelts_buyuk.webp"),
     description: "Tek kişilik keyif için ideal boyut.",
   },
   {
     id: "sapka-bardak",
     name: "Şapka Bardak",
     weight: "80 g",
-    image: imagePath("/images/servings/minimelts_sapka.png"),
+    image: imagePath("/images/servings/minimelts_sapka.webp"),
     description: "Şapka şeklinde eğlenceli sunum, 80 g keyif.",
   },
   {
     id: "kasikli-paket",
     name: "Kaşıkla Kapatılmış Paket",
     weight: "70 g",
-    image: imagePath("/images/servings/minimelts_kas_kap_urun.png"),
+    image: imagePath("/images/servings/minimelts_kas_kap_urun.webp"),
     description: "Taşınabilir ve pratik paketleme, her yerde tüketilebilir.",
   },
   {

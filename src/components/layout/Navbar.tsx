@@ -34,7 +34,7 @@ export function Navbar() {
         <div className="flex items-center justify-between px-6 py-4">
           <Link href="/" className="flex items-center gap-2" aria-label={`${SITE_NAME} ana sayfaya dön`}>
             <Image
-              src={imagePath("/images/logo.png")}
+              src={imagePath("/images/logo.webp")}
               alt={SITE_NAME}
               width={120}
               height={40}
