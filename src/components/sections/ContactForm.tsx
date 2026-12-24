@@ -9,6 +9,9 @@ import { Button } from "@/components/ui/Button";
 import { Input } from "@/components/ui/Input";
 import { CONTACT } from "@/lib/constants";
 import { imagePath } from "@/lib/basePath";
+import { useState } from "react";
+
+const WEB3FORMS_ACCESS_KEY = "ebc4e6fb-b7d4-470f-8823-f2d15b0e7a5b";
 
 const contactSchema = z.object({
   name: z.string().min(2, "İsim en az 2 karakter olmalı"),
@@ -20,19 +23,50 @@ const contactSchema = z.object({
 type ContactFormData = z.infer<typeof contactSchema>;
 
 export function ContactForm() {
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [submitStatus, setSubmitStatus] = useState<"idle" | "success" | "error">(
+    "idle"
+  );
+
   const {
     register,
     handleSubmit,
     formState: { errors },
+    reset,
   } = useForm<ContactFormData>({
     resolver: zodResolver(contactSchema),
   });
 
-  const onSubmit = (data: ContactFormData) => {
-    // Form submission logic would go here
-    alert(
-      `Teşekkürler ${data.name} ${data.surname}! Mesajınız alınmıştır. En kısa sürede size dönüş yapacağız.`
-    );
+  const onSubmit = async (data: ContactFormData) => {
+    setIsSubmitting(true);
+    setSubmitStatus("idle");
+
+    try {
+      const formData = new FormData();
+      formData.append("access_key", WEB3FORMS_ACCESS_KEY);
+      formData.append("name", `${data.name} ${data.surname}`);
+      formData.append("email", data.email);
+      formData.append("message", data.message);
+      formData.append("subject", "minimelts İletişim Formu");
+
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        body: formData,
+      });
+
+      const result = await response.json();
+
+      if (response.ok && result.success) {
+        setSubmitStatus("success");
+        reset();
+      } else {
+        setSubmitStatus("error");
+      }
+    } catch {
+      setSubmitStatus("error");
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -167,10 +201,36 @@ export function ContactForm() {
                 <p className="text-sm text-destructive">{errors.message.message}</p>
               )}
             </div>
-            <Button type="submit" size="lg" className="w-full">
-              <Send size={20} className="mr-2" />
-              Mesajı Gönder
+            <Button
+              type="submit"
+              size="lg"
+              className="w-full"
+              disabled={isSubmitting}
+            >
+              {isSubmitting ? (
+                <>
+                  <Send size={20} className="mr-2" />
+                  Gönderiliyor...
+                </>
+              ) : (
+                <>
+                  <Send size={20} className="mr-2" />
+                  Mesajı Gönder
+                </>
+              )}
             </Button>
+
+            {submitStatus === "success" && (
+              <div className="p-4 rounded-xl bg-green-50 border border-green-200 text-green-800 text-sm text-center">
+                Teşekkürler! Mesajınız başarıyla gönderildi. En kısa sürede size dönüş yapacağız.
+              </div>
+            )}
+
+            {submitStatus === "error" && (
+              <div className="p-4 rounded-xl bg-red-50 border border-red-200 text-red-800 text-sm text-center">
+                Mesaj gönderilirken bir hata oluştu. Lütfen tekrar deneyiniz.
+              </div>
+            )}
           </form>
         </div>
       </div>
