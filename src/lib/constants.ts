@@ -9,7 +9,7 @@ import { imagePath } from "@/lib/basePath";
 export const CONTACT = {
   company: "minimelts Gıda",
   phone1: "(0 312) 473 22 92",
-  phone2: "0 542 325 56 42",
+  phone2: "0 539 653 42 32",
   email: "info@minimelts.com.tr",
   address: "Ümit Mahallesi 2483. Caddesi, Ümit, Ümitköy - Alacaatlı Köyü Yolu no:59, 06810 Çankaya/Ankara",
 };
@@ -19,7 +19,7 @@ export const SOCIAL = {
   twitter: "https://twitter.com/minimelts",
   youtube: "https://youtube.com/minimelts",
   instagram: "https://www.instagram.com/minimelts_turkiye/",
-  whatsapp: "https://wa.me/905423255642",
+  whatsapp: "https://wa.me/905396534232",
 };
 
 export const NAV_LINKS = [

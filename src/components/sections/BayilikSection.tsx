@@ -132,7 +132,7 @@ export function BayilikSection() {
                 Bayilik Başvurusu Yap
               </Link>
               <a
-                href="https://wa.me/905423255642"
+                href="https://wa.me/905396534232"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-6 py-3 rounded-full bg-emerald-600 text-white font-bold text-sm hover:bg-emerald-700 transition-colors"
