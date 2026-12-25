@@ -80,13 +80,11 @@ export function Hero() {
           </div>
 
           <div className="lg:w-3/5 relative">
-            <div ref={videoRef} className="relative rounded-[4rem] overflow-hidden shadow-2xl border-4 border-white/20 h-[465px]">
-              <video src="./videos/hero-bg.webm" poster={imagePath("/images/hero-poster.webp")} className="w-full h-full object-cover block" autoPlay muted loop playsInline aria-label="minimelts dondurma tanıtım videosu" />
+            <div ref={videoRef} className="relative rounded-[3rem] overflow-hidden shadow-2xl border-4 border-white/20 min-h-[700px] md:min-h-[650px] lg:h-[650px] lg:w-[365px] lg:mx-auto">
+              <video src="/videos/hero-bg-bayilik.webm" poster={imagePath("/images/hero-poster.webp")} className="w-full h-full object-cover block" autoPlay muted loop playsInline aria-label="minimelts dondurma tanıtım videosu" />
               <div className="absolute inset-x-1/2 bottom-6 -translate-x-1/2 flex flex-col items-center gap-1 px-5 py-3 max-w-2xl w-full rounded-full bg-white shadow-[0_4px_20px_rgba(0,0,0,0.15)] border border-white/80 z-20">
                 <div className="flex items-center gap-1 text-[11px] font-black text-brand-mini-600 uppercase tracking-wider whitespace-nowrap leading-none">
                   <span>-197 °C Sıvı Nitrojen</span>
-                  <span className="text-brand-melts-500 font-medium">|</span>
-                  <span>Doğal çerik</span>
                   <span className="text-brand-melts-500 font-medium">|</span>
                   <span>Patentli Teknoloji</span>
                 </div>
