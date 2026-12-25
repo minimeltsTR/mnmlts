@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Baloo_2, Nunito } from "next/font/google";
 import { SITE } from "@/lib/site";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { WebMCPTools } from "@/components/sections/WebMCPTools";
 import "./globals.css";
 
 const baloo2 = Baloo_2({ subsets: ["latin", "latin-ext"], variable: "--font-baloo2", weight: "800" });
@@ -80,8 +81,19 @@ export default function RootLayout({
     <html lang="tr" dir="ltr" className={`${baloo2.variable} ${nunito.variable} h-full antialiased`}>
       <head>
         <link rel="manifest" href="/manifest.webmanifest" />
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K3QHLG3D"></script>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+            `,
+          }}
+        />
       </head>
       <body className="min-h-dvh flex flex-col overflow-x-hidden">
+        <WebMCPTools />
         <JsonLd
           breadcrumbs={[{ name: "Anasayfa", url: "/" }]}
           pageType="HomePage"

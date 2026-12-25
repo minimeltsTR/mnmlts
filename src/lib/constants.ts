@@ -245,3 +245,4 @@ export const BAYILIK_CONTENT = {
     "Dünyanın her yerinden ortaklarla deneyimlerin paylaşıldığı yıllık toplantılar",
   ],
 };
+

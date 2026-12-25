@@ -52,6 +52,28 @@ export function Footer() {
           </div>
 
           <div>
+            <h4 className="font-display text-white font-bold mb-6">Hukuki</h4>
+            <ul className="space-y-3">
+              <li key="terms">
+                <Link
+                  href="/terms"
+                  className="text-sm text-slate-400 hover:text-white transition-colors"
+                >
+                  Hukiki Ususlar
+                </Link>
+              </li>
+              <li key="privacy">
+                <Link
+                  href="/privacy"
+                  className="text-sm text-slate-400 hover:text-white transition-colors"
+                >
+                  Gizlilik Politikası
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          <div>
             <h4 className="font-display text-white font-bold mb-6">İletişim</h4>
             <ul className="space-y-4">
               <li className="flex items-start gap-3 text-sm text-slate-400">

@@ -10,6 +10,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: "/bayilik", lastModified: new Date(), changeFrequency: "monthly", priority: 0.7 },
     { url: "/hikayemiz", lastModified: new Date(), changeFrequency: "monthly", priority: 0.6 },
     { url: "/iletisim", lastModified: new Date(), changeFrequency: "monthly", priority: 0.5 },
+    { url: "/terms", lastModified: new Date(), changeFrequency: "yearly", priority: 0.3 },
+    { url: "/privacy", lastModified: new Date(), changeFrequency: "yearly", priority: 0.3 },
   ];
 
   return pages.map((page) => ({
