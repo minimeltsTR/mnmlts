@@ -13,7 +13,7 @@ minimelts rengarenk tatlarıyla her tanesinde bir mutluluk sunuyor. -197°C kriy
 - Hikayemiz: ${SITE.url}/hikayemiz
 - Bayilik: ${SITE.url}/bayilik
 - Iletisim: ${SITE.url}/iletisim
-- Hukiki Hususlar: ${SITE.url}/terms
+- Hukuki Hususlar: ${SITE.url}/terms
 - Gizlilik Politikasi: ${SITE.url}/privacy
 
 ## Iletisim

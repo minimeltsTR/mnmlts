@@ -14,7 +14,7 @@ ${SITE_URL}/
 - Hikayemiz: ${SITE_URL}/hikayemiz
 - Bayilik: ${SITE_URL}/bayilik
 - İletişim: ${SITE_URL}/iletisim
-- Hukiki Hususlar: ${SITE_URL}/terms
+- Hukuki Hususlar: ${SITE_URL}/terms
 - Gizlilik Politikasi: ${SITE_URL}/privacy
 
 ## Iletisim
