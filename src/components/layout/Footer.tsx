@@ -59,7 +59,7 @@ export function Footer() {
                   href="/terms"
                   className="text-sm text-slate-400 hover:text-white transition-colors"
                 >
-                  Hukiki Ususlar
+                  Hukiki Hususlar
                 </Link>
               </li>
               <li key="privacy">

@@ -6,11 +6,11 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { SITE, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Hukiki Ususlar | minimelts",
+  title: "Hukiki Hususlar | minimelts",
   description:
     "minimelts web sitesi hukuki kullanım şartları, sorumluluk reddi ve hizmet koşulları.",
   openGraph: {
-    title: "Hukiki Ususlar | minimelts",
+    title: "Hukiki Hususlar | minimelts",
     description:
       "minimelts web sitesi hukuki kullanım şartları, sorumluluk reddi ve hizmet koşulları.",
     type: "website",
@@ -26,21 +26,21 @@ export default function TermsPage() {
       <JsonLd
         breadcrumbs={[
           { name: "Anasayfa", url: "/" },
-          { name: "Hukiki Ususlar", url: "/terms" },
+          { name: "Hukiki Hususlar", url: "/terms" },
         ]}
         pageType="AboutPage"
       />
       <main id="main-content">
         <PageHeader
-          title="Hukiki Ususlar"
+          title="Hukiki Hususlar"
           breadcrumbs={[
             { name: "Anasayfa", href: "/" },
-            { name: "Hukiki Ususlar", href: "/terms" },
+            { name: "Hukiki Hususlar", href: "/terms" },
           ]}
         />
         <section className="section-padding max-w-3xl mx-auto">
           <h2 className="font-display text-2xl md:text-3xl font-bold text-foreground mb-6">
-            Hukiki Ususlar
+            Hukiki Hususlar
           </h2>
           <p className="text-muted-foreground leading-relaxed mb-4">
             Bu web sitesi minimelts Gıda tarafından işletilmektedir. Site'i kullandığınızda
