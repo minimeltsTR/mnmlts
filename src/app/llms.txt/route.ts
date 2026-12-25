@@ -5,16 +5,16 @@ export const dynamic = "force-static";
 export async function GET() {
   const markdown = `# minimelts
 
-minimelts rengarenk tatlarıyla her tanesinde bir mutluluk sunuyor. -197°C kriyojenik teknoloji ile üretilen, yapay koruyucu içermeyen doyurucu dondurma deneyimi.
+> minimelts rengarenk tatlarıyla her tanesinde bir mutluluk sunuyor. -197°C kriyojenik teknoloji ile üretilen, yapay koruyucu içermeyen doyurucu dondurma deneyimi.
 
 ## Site
-- Ana Sayfa: ${SITE.url}/
-- Ürünler: ${SITE.url}/urunler
-- Hikayemiz: ${SITE.url}/hikayemiz
-- Bayilik: ${SITE.url}/bayilik
-- Iletisim: ${SITE.url}/iletisim
-- Hukuki Hususlar: ${SITE.url}/terms
-- Gizlilik Politikasi: ${SITE.url}/privacy
+- [Ana Sayfa](${SITE.url}/)
+- [Ürünler](${SITE.url}/urunler)
+- [Hikayemiz](${SITE.url}/hikayemiz)
+- [Bayilik](${SITE.url}/bayilik)
+- [Iletisim](${SITE.url}/iletisim)
+- [Hukuki Hususlar](${SITE.url}/terms)
+- [Gizlilik Politikasi](${SITE.url}/privacy)
 
 ## Iletisim
 - E-posta: ${SITE.contact.email}
