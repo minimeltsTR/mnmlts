@@ -58,6 +58,13 @@ export function middleware(request: NextRequest) {
     return response;
   }
 
+  // --- Content-Signal for robots.txt ---
+  if (pathname === "/robots.txt") {
+    const response = NextResponse.next();
+    response.headers.set("Content-Signal", "search=yes, ai-train=no");
+    return response;
+  }
+
   return NextResponse.next();
 }
 
@@ -69,8 +76,8 @@ export const config = {
      * - _next/static (static files)
      * - _next/image (image optimization files)
      * - favicon.ico (favicon file)
-     * - images, videos, public assets
+     * - images, videos, public assets (except robots.txt)
      */
-    "/((?!api|_next/static|_next/image|favicon.ico|.*\\..*).*)",
+    "/((?!api|_next/static|_next/image|favicon.ico)(?!.*\\.(?!txt$)).*)",
   ],
 };

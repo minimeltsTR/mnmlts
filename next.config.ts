@@ -5,6 +5,15 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
+  async redirects() {
+    return [
+      {
+        source: "/about",
+        destination: "/hikayemiz",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;
