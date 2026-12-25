@@ -1,0 +1,25 @@
+{
+  "name": "minimelts – Mutluluk Avucunun İçinde",
+  "short_name": "minimelts",
+  "description": "minimelts rengarenk tatlarıyla her tanesinde bir mutluluk sunuyor. -197°C kriyojenik teknoloji ile üretilen, yapay koruyucu içermeyen doyurucu dondurma deneyimi.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f172a",
+  "orientation": "portrait",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "/favicon-150x150.png",
+      "sizes": "150x150",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -16,9 +16,9 @@ export const metadata: Metadata = {
     description:
       "minimelts'in tüm lezzet çeşitleri ve servis seçeneklerini keşfedin. 11 farklı rengarenk tat, -197°C kriyojenik teknoloji ile üretilen, yapay koruyucu içermeyen dondurma deneyimi.",
     type: "website",
-    url: "/urunler",
+    url: "https://minimelts.com.tr/urunler",
   },
-  alternates: { canonical: "/urunler" },
+  alternates: { canonical: "https://minimelts.com.tr/urunler" },
 };
 
 export default function UrunlerPage() {

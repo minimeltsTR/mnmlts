@@ -78,6 +78,9 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="tr" dir="ltr" className={`${baloo2.variable} ${nunito.variable} h-full antialiased`}>
+      <head>
+        <link rel="manifest" href="/manifest.webmanifest" />
+      </head>
       <body className="min-h-dvh flex flex-col overflow-x-hidden">
         <JsonLd
           breadcrumbs={[{ name: "Anasayfa", url: "/" }]}

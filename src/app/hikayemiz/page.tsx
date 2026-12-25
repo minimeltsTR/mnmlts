@@ -15,9 +15,9 @@ export const metadata: Metadata = {
     description:
       "minimelts'in kuruluş hikâsesi, -197°C kriyojenik dondurma teknolojisi ve doğal, yapay koruyucu içermeyen lezzet anlayışı. Her boncukta yeni bir deneyim.",
     type: "website",
-    url: "/hikayemiz",
+    url: "https://minimelts.com.tr/hikayemiz",
   },
-  alternates: { canonical: "/hikayemiz" },
+  alternates: { canonical: "https://minimelts.com.tr/hikayemiz" },
 };
 
 export default function HikayemizPage() {

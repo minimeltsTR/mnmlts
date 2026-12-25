@@ -14,9 +14,9 @@ export const metadata: Metadata = {
     description:
       "minimelts ile iletişime geçin. Ankara Ümitköy adresimiz, telefon numaralarımız ve e-posta ile bize ulaşabilirsiniz. Franchise başvurularınız için de buradayız.",
     type: "website",
-    url: "/iletisim",
+    url: "https://minimelts.com.tr/iletisim",
   },
-  alternates: { canonical: "/iletisim" },
+  alternates: { canonical: "https://minimelts.com.tr/iletisim" },
 };
 
 export default function IletisimPage() {

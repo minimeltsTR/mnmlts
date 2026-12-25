@@ -6,17 +6,17 @@ import { PageHeader } from "@/components/sections/PageHeader";
 import { JsonLd } from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = {
-  title: "Dünyada / Franchise Bayilik | minimelts",
+  title: "Kendi Şehrinizde MiniMelts Bayisi Olun | minimelts",
   description:
-    "minimelts franchise bayilik modelloğumu ile birlikte çalışın. Ankara ve Türkiye genelinde doyurucu, lezzetli ve yapay koruyucu içermeyen kriyojenik dondurma satış noktası açın.",
+    "50 ülkede kanıtlanmış iş modelimiz, anahtar teslim konseptimiz ve güçlü tedarik ağımızla kârlı bir yatırıma başlayın. Şehrinizde MiniMelts bayisi olun.",
   openGraph: {
-    title: "Dünyada / Franchise Bayilik | minimelts",
+    title: "Kendi Şehrinizde MiniMelts Bayisi Olun | minimelts",
     description:
-      "minimelts franchise bayilik modelloğumu ile birlikte çalışın. Ankara ve Türkiye genelinde doyurucu, lezzetli ve yapay koruyucu içermeyen kriyojenik dondurma satış noktası açın.",
+      "50 ülkede kanıtlanmış iş modelimiz, anahtar teslim konseptimiz ve güçlü tedarik ağımızla kârlı bir yatırıma başlayın. Şehrinizde MiniMelts bayisi olun.",
     type: "website",
-    url: "/bayilik",
+    url: "https://minimelts.com.tr/bayilik",
   },
-  alternates: { canonical: "/bayilik" },
+  alternates: { canonical: "https://minimelts.com.tr/bayilik" },
 };
 
 export default function BayilikPage() {
